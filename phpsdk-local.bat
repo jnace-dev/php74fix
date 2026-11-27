@@ -1,0 +1,3 @@
+@echo off
+REM Windows 7 / Windows Server 2008 R2 = NT 6.1
+set CL=/DWINVER=0x0601 /D_WIN32_WINNT=0x0601 /DNTDDI_VERSION=0x06010000 %CL%
